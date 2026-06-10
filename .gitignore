@@ -1,5 +1,5 @@
 .env
-uploads/
+media/
 venv/
 __pycache__/
 *.pyc
