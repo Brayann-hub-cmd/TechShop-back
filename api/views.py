@@ -325,8 +325,7 @@ class CommandeDetailView(APIView):
         commande = get_object_or_404(Commande, pk=pk)
         return Response(CommandeSerializer(commande).data)
 
-    def put(self, request, pk):
-        """Admin → modifier le statut d'une commande."""
+    def patch(self, request, pk):
         admin, err = get_admin_from_token(request)
         if err:
             return err
